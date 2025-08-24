@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Yash Singh Rajput | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <!-- Video background container -->
+    <div class="video-container">
+      <!--
+        Paste your YouTube embed link below.
+        Replace YOUR_VIDEO_ID with the actual YouTube video ID.
+        Example:
+        If URL is https://www.youtube.com/watch?v=dQw4w9WgXcQ
+        Then YOUR_VIDEO_ID = dQw4w9WgXcQ
+      -->
+      <iframe
+        src="https://www.youtube.com/embed/P90X9xxm1gc" title="Technology Background Template 1080|Copyright free |Intro template Full HD with sound|Free video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"
+        frameborder="0"
+        allow="autoplay; fullscreen"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="glow">Yash Singh Rajput</h1>
+      <p class="tagline">Future Billionaire | Tech Inventor | Dreamer</p>
+      <blockquote>"Greatness is built step by step, invention by invention."</blockquote>
+      <a href="projects.html" class="btn">Explore My Work</a>
+    </div>
+  </header>
+
+  <section id="chat-section">
+    <h2>Ask My Chatbot</h2>
+    <div id="chatbox">
+      <input type="text" id="userInput" placeholder="Ask me about projects, hobbies, future...">
+      <button onclick="talk()">Send</button>
+      <p id="botReply"></p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

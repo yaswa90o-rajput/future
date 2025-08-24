@@ -1,0 +1,149 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0a0a0a;
+  color: #eee;
+}
+
+/* Navigation Bar */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background: #1e0202;
+  padding: 15px 0;
+}
+nav a {
+  color: #eee;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #00f0ff;
+}
+
+/* Hero Section with Background Video */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* ✅ Video Background */
+.video-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none; /* prevent clicking */
+}
+
+/* Hero Content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  top: 20%;
+}
+.glow {
+  font-size: 3.5em;
+  color: #00f0ff;
+  text-shadow: 0 0 20px #0ff;
+}
+.tagline {
+  font-size: 1.5em;
+  margin: 10px 0;
+}
+blockquote {
+  font-style: italic;
+  color: #aaa;
+  margin: 20px auto;
+}
+
+/* Button */
+.btn {
+  padding: 15px 30px;
+  background: #00f0ff;
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #0ff;
+  box-shadow: 0 0 15px #00f0ff;
+}
+
+/* Projects Section */
+.project-card {
+  background: #111;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,255,255,0.3);
+}
+.project-card iframe {
+  width: 100%;
+  height: 400px;
+}
+
+/* Chatbot Section */
+#chatbox {
+  max-width: 500px;
+  margin: 20px auto;
+  text-align: center;
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,255,255,0.2);
+}
+#userInput {
+  padding: 10px;
+  width: 70%;
+  border: none;
+  border-radius: 5px;
+}
+button {
+  padding: 10px 20px;
+  background: #00f0ff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #0ff;
+}
+
+/* ✅ Smooth Fade-in Animation */
+.hero-content h1, 
+.hero-content p, 
+.hero-content blockquote, 
+.hero-content a {
+  animation: fadeInUp 1.2s ease forwards;
+  opacity: 0;
+}
+.hero-content h1 { animation-delay: 0.2s; }
+.hero-content p { animation-delay: 0.4s; }
+.hero-content blockquote { animation-delay: 0.6s; }
+.hero-content a { animation-delay: 0.8s; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
